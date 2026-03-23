@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="2" total="3" passed="1" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[database connectivity-->beforesuite]]>
+    </line>
+    <line>
+      <![CDATA[used for parallel execution-->beforetest]]>
+    </line>
+    <line>
+      <![CDATA[execution started]]>
+    </line>
+    <line>
+      <![CDATA[execution successful]]>
+    </line>
+    <line>
+      <![CDATA[used for parallel execution-->aftertest]]>
+    </line>
+    <line>
+      <![CDATA[closing database connectivity-->aftersuite]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2026-03-23T17:45:04 IST" name="Default suite" finished-at="2026-03-23T17:45:09 IST" duration-ms="5488">
+    <groups>
+      <group name="smoketest">
+        <method signature="CreateCampaignTest.createCampaignWithMandatoryFieldTest()[pri:0, instance:Campaign.CreateCampaignTest@6fa51cd4]" name="createCampaignWithMandatoryFieldTest" class="Campaign.CreateCampaignTest"/>
+      </group> <!-- smoketest -->
+    </groups>
+    <test started-at="2026-03-23T17:45:04 IST" name="Default test" finished-at="2026-03-23T17:45:09 IST" duration-ms="5488">
+      <class name="Campaign.CreateCampaignTest">
+        <test-method is-config="true" signature="beforesuite()[pri:0, instance:Campaign.CreateCampaignTest@6fa51cd4]" started-at="2026-03-23T17:45:04 IST" name="beforesuite" finished-at="2026-03-23T17:45:04 IST" duration-ms="15" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[database connectivity-->beforesuite]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- beforesuite -->
+        <test-method is-config="true" signature="beforetest()[pri:0, instance:Campaign.CreateCampaignTest@6fa51cd4]" started-at="2026-03-23T17:45:04 IST" name="beforetest" finished-at="2026-03-23T17:45:04 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[used for parallel execution-->beforetest]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- beforetest -->
+        <test-method is-config="true" signature="beforeclass()[pri:0, instance:Campaign.CreateCampaignTest@6fa51cd4]" started-at="2026-03-23T17:45:04 IST" name="beforeclass" finished-at="2026-03-23T17:45:05 IST" duration-ms="1566" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeclass -->
+        <test-method is-config="true" signature="beforemethod()[pri:0, instance:Campaign.CreateCampaignTest@6fa51cd4]" started-at="2026-03-23T17:45:05 IST" name="beforemethod" finished-at="2026-03-23T17:45:07 IST" duration-ms="1270" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethod -->
+        <test-method signature="createCampaignWithMandatoryFieldTest()[pri:0, instance:Campaign.CreateCampaignTest@6fa51cd4]" started-at="2026-03-23T17:45:07 IST" name="createCampaignWithMandatoryFieldTest" finished-at="2026-03-23T17:45:08 IST" duration-ms="1896" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[execution started]]>
+            </line>
+            <line>
+              <![CDATA[execution successful]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- createCampaignWithMandatoryFieldTest -->
+        <test-method is-config="true" signature="aftermethod()[pri:0, instance:Campaign.CreateCampaignTest@6fa51cd4]" started-at="2026-03-23T17:45:08 IST" name="aftermethod" finished-at="2026-03-23T17:45:09 IST" duration-ms="493" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermethod -->
+        <test-method is-config="true" signature="afterclass()[pri:0, instance:Campaign.CreateCampaignTest@6fa51cd4]" started-at="2026-03-23T17:45:09 IST" name="afterclass" finished-at="2026-03-23T17:45:09 IST" duration-ms="210" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterclass -->
+        <test-method is-config="true" signature="aftertest()[pri:0, instance:Campaign.CreateCampaignTest@6fa51cd4]" started-at="2026-03-23T17:45:09 IST" name="aftertest" finished-at="2026-03-23T17:45:09 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[used for parallel execution-->aftertest]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- aftertest -->
+        <test-method is-config="true" signature="aftersuite()[pri:0, instance:Campaign.CreateCampaignTest@6fa51cd4]" started-at="2026-03-23T17:45:09 IST" name="aftersuite" finished-at="2026-03-23T17:45:09 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[closing database connectivity-->aftersuite]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- aftersuite -->
+      </class> <!-- Campaign.CreateCampaignTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

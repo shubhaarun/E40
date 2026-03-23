@@ -1,0 +1,17 @@
+package Batch;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.testng.annotations.Test;
+
+public class Demo6 {
+
+		@Test
+		public void sample6() {
+			WebDriver driver=new ChromeDriver();
+			driver.manage().window().maximize();
+			driver.get("https://www.flipkart.com/");
+			driver.close();
+		}
+
+}
